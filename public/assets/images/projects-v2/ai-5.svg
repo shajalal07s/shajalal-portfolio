@@ -1,0 +1,78 @@
+<svg width="800" height="500" viewBox="0 0 800 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0a0a14"/>
+      <stop offset="1" stop-color="#05050c"/>
+    </linearGradient>
+    <linearGradient id="accent5" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366f1"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="card5" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#12121e"/>
+      <stop offset="1" stop-color="#0c0c16"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg5)"/>
+
+  <!-- browser chrome -->
+  <rect x="12" y="8" width="776" height="30" rx="7" fill="#151522"/>
+  <circle cx="28" cy="23" r="4" fill="#ff5f57"/>
+  <circle cx="42" cy="23" r="4" fill="#febc2e"/>
+  <circle cx="56" cy="23" r="4" fill="#28c840"/>
+  <rect x="130" y="16" width="400" height="14" rx="7" fill="#20202e"/>
+  <rect x="700" y="16" width="66" height="14" rx="7" fill="#20202e"/>
+
+  <!-- navbar -->
+  <rect x="12" y="38" width="776" height="44" fill="#0d0d18"/>
+  <rect x="40" y="52" width="90" height="16" rx="8" fill="#222238"/>
+  <rect x="520" y="54" width="50" height="12" rx="6" fill="#191928"/>
+  <rect x="580" y="54" width="50" height="12" rx="6" fill="#191928"/>
+  <rect x="640" y="54" width="50" height="12" rx="6" fill="#191928"/>
+  <rect x="704" y="50" width="60" height="20" rx="10" fill="#22223a"/>
+
+  <!-- big editorial hero -->
+  <rect x="12" y="82" width="776" height="176" fill="url(#card5)"/>
+  <rect x="48" y="104" width="26" height="26" rx="7" fill="url(#accent5)"/>
+  <rect x="48" y="140" width="520" height="34" rx="6" fill="#1c1c32"/>
+  <rect x="48" y="182" width="470" height="34" rx="6" fill="#161628"/>
+  <rect x="48" y="228" width="200" height="16" rx="8" fill="#202038"/>
+  <rect x="264" y="228" width="120" height="16" rx="8" fill="#202038"/>
+
+  <!-- floating tilt card -->
+  <rect x="640" y="118" width="110" height="120" rx="14" fill="#14141f" transform="rotate(8 640 118)"/>
+  <rect x="656" y="136" width="78" height="14" rx="7" fill="url(#accent5)" opacity="0.7" transform="rotate(8 640 118)"/>
+  <rect x="656" y="158" width="60" height="10" rx="5" fill="#202034" transform="rotate(8 640 118)"/>
+  <rect x="656" y="176" width="70" height="10" rx="5" fill="#202034" transform="rotate(8 640 118)"/>
+  <rect x="656" y="200" width="70" height="20" rx="10" fill="url(#accent5)" transform="rotate(8 640 118)"/>
+
+  <!-- marquee band -->
+  <rect x="12" y="258" width="776" height="34" fill="#0d0d18"/>
+  <rect x="0" y="276" width="800" height="4" fill="url(#accent5)" opacity="0.35"/>
+
+  <!-- three cards -->
+  <rect x="40" y="306" width="225" height="116" rx="12" fill="url(#card5)"/>
+  <rect x="56" y="322" width="60" height="60" rx="10" fill="#18182a"/>
+  <rect x="128" y="326" width="110" height="12" rx="6" fill="#1c1c32"/>
+  <rect x="128" y="346" width="90" height="10" rx="5" fill="#191928"/>
+  <rect x="56" y="396" width="120" height="10" rx="5" fill="#202038"/>
+
+  <rect x="287" y="306" width="225" height="116" rx="12" fill="url(#card5)"/>
+  <rect x="303" y="322" width="60" height="60" rx="10" fill="#18182a"/>
+  <rect x="375" y="326" width="110" height="12" rx="6" fill="#1c1c32"/>
+  <rect x="375" y="346" width="90" height="10" rx="5" fill="#191928"/>
+  <rect x="303" y="396" width="120" height="10" rx="5" fill="#202038"/>
+
+  <rect x="534" y="306" width="225" height="116" rx="12" fill="url(#card5)"/>
+  <rect x="550" y="322" width="60" height="60" rx="10" fill="#18182a"/>
+  <rect x="622" y="326" width="110" height="12" rx="6" fill="#1c1c32"/>
+  <rect x="622" y="346" width="90" height="10" rx="5" fill="#191928"/>
+  <rect x="550" y="396" width="120" height="10" rx="5" fill="#202038"/>
+
+  <!-- footer -->
+  <rect x="12" y="432" width="776" height="56" fill="#080810"/>
+  <rect x="40" y="452" width="100" height="12" rx="6" fill="#1c1c2e"/>
+  <rect x="150" y="452" width="60" height="12" rx="6" fill="#1c1c2e"/>
+  <rect x="660" y="452" width="110" height="12" rx="6" fill="#1c1c2e"/>
+</svg>

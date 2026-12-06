@@ -1,0 +1,76 @@
+<svg width="1200" height="750" viewBox="0 0 1200 750" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="750" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b090d"/>
+      <stop offset="1" stop-color="#3a1119"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(920 340) rotate(90) scale(360)">
+      <stop stop-color="#c98a54" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#c98a54" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#f6ead9"/>
+      <stop offset="1" stop-color="#e8cfae"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+
+  <!-- browser chrome -->
+  <rect x="24" y="20" width="1152" height="44" rx="10" fill="#120507"/>
+  <circle cx="47" cy="42" r="5" fill="#a5494f"/>
+  <circle cx="65" cy="42" r="5" fill="#b8814f"/>
+  <circle cx="83" cy="42" r="5" fill="#6f8b64"/>
+  <rect x="108" y="34" width="330" height="16" rx="8" fill="#2a1015"/>
+  <text x="122" y="46" fill="#9b7378" font-family="Arial, sans-serif" font-size="10">nexora-delta-henna.vercel.app</text>
+
+  <!-- frame -->
+  <rect x="24" y="76" width="1152" height="638" rx="14" fill="#200b10" stroke="#5a2430" stroke-width="1.5"/>
+
+  <!-- top nav -->
+  <text x="70" y="124" fill="#e8cfae" font-family="Georgia, serif" font-size="21" letter-spacing="4">NEXORA</text>
+  <text x="204" y="124" fill="#a97a74" font-family="Arial, sans-serif" font-size="10" letter-spacing="4">DELTA HENNA</text>
+  <text x="700" y="123" fill="#c9a9a3" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">HOME</text>
+  <text x="778" y="123" fill="#c9a9a3" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">SERVICES</text>
+  <text x="872" y="123" fill="#c9a9a3" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">GALLERY</text>
+  <text x="958" y="123" fill="#c9a9a3" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">CONTACT</text>
+  <rect x="1038" y="103" width="96" height="28" rx="14" fill="#e8cfae"/>
+  <text x="1059" y="121" fill="#2a0d12" font-family="Arial, sans-serif" font-size="9" letter-spacing="1">BOOK NOW</text>
+  <line x1="70" y1="148" x2="1130" y2="148" stroke="#4a1b24" stroke-width="1"/>
+
+  <!-- hero copy -->
+  <text x="70" y="232" fill="#c98787" font-family="Arial, sans-serif" font-size="11" letter-spacing="4">HENNA ARTISTRY · BODY ART · EVENTS</text>
+  <text x="68" y="330" fill="url(#cream)" font-family="Georgia, serif" font-size="72" letter-spacing="2">Nexora Delta</text>
+  <text x="68" y="404" fill="url(#cream)" font-family="Georgia, serif" font-size="72" letter-spacing="2">Henna</text>
+  <text x="70" y="452" fill="#c7a29f" font-family="Arial, sans-serif" font-size="14">A business website concept focused on visual storytelling,</text>
+  <text x="70" y="474" fill="#c7a29f" font-family="Arial, sans-serif" font-size="14">service presentation and a responsive browsing experience.</text>
+
+  <rect x="70" y="512" width="154" height="42" rx="4" fill="#e8cfae"/>
+  <text x="93" y="537" fill="#2a0d12" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.5">VIEW SERVICES</text>
+  <rect x="238" y="512" width="142" height="42" rx="4" stroke="#7c4a4a" stroke-width="1"/>
+  <text x="263" y="537" fill="#e8cfae" font-family="Arial, sans-serif" font-size="10" letter-spacing="1.5">GET IN TOUCH</text>
+
+  <!-- decorative henna medallion -->
+  <circle cx="900" cy="378" r="190" stroke="#7c4a4a" stroke-width="1" opacity="0.7"/>
+  <circle cx="900" cy="378" r="160" stroke="#a8745c" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="900" cy="378" r="118" stroke="#e8cfae" stroke-width="1" opacity="0.5"/>
+  <circle cx="900" cy="378" r="72" stroke="#c98a54" stroke-width="1.4" opacity="0.9"/>
+  <circle cx="900" cy="378" r="10" fill="#e8cfae" opacity="0.9"/>
+  <g stroke="#d3a479" stroke-width="1.2" opacity="0.7" fill="none">
+    <path d="M900 218 C 940 260, 1040 300, 1040 378 C 1040 456, 940 496, 900 538 C 860 496, 760 456, 760 378 C 760 300, 860 260, 900 218 Z"/>
+    <path d="M900 260 C 930 292, 998 322, 998 378 C 998 434, 930 464, 900 496 C 870 464, 802 434, 802 378 C 802 322, 870 292, 900 260 Z"/>
+    <path d="M900 300 C 920 322, 958 340, 958 378 C 958 416, 920 434, 900 456 C 880 434, 842 416, 842 378 C 842 340, 880 322, 900 300 Z"/>
+    <path d="M900 218 L 900 538 M 760 378 L 1040 378 M 801 279 L 999 477 M 999 279 L 801 477"/>
+  </g>
+  <g fill="#e8cfae" opacity="0.55">
+    <circle cx="900" cy="188" r="3"/>
+    <circle cx="1090" cy="378" r="3"/>
+    <circle cx="900" cy="568" r="3"/>
+    <circle cx="710" cy="378" r="3"/>
+  </g>
+
+  <!-- bottom note -->
+  <text x="70" y="672" fill="#8c6467" font-family="Arial, sans-serif" font-size="10" letter-spacing="3">WORDPRESS · ELEMENTOR · CUSTOM CSS</text>
+  <text x="1010" y="672" fill="#8c6467" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">PROJECT PREVIEW</text>
+</svg>

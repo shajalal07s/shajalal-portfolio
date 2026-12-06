@@ -1,0 +1,42 @@
+"use client";
+import { useState } from "react";
+import CountUp from "react-countup";
+import { InView } from "react-intersection-observer";
+
+interface CountType {
+  number: number;
+  text?: string;
+  add_style?: boolean;
+  decimals?: number;
+  duration?: number;
+}
+
+const Count = ({ number, text, add_style, decimals = 0, duration = 2 }: CountType) => {
+  const [focus, setFocus] = useState<boolean>(false);
+  const visibleChangeHandler = (isVisible: boolean) => {
+    if (isVisible) {
+      if (!focus) {
+        setFocus(true);
+      }
+    }
+  };
+
+  return (
+    <>
+      <CountUp start={focus ? 0 : undefined} end={number} decimals={decimals} duration={duration}>
+        {({ countUpRef }) => (
+          <div className={`d-inline ${add_style ? "align-items-center justify-content-center" : ""} `}>
+            <span ref={countUpRef} />
+            <InView
+              as="span"
+              onChange={(inView: boolean) => visibleChangeHandler(inView)}>
+              {text && <span>{text}</span>}
+            </InView>
+          </div>
+        )}
+      </CountUp>
+    </>
+  );
+};
+
+export default Count;

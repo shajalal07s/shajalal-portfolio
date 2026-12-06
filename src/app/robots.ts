@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: "/",
       disallow: ["/api/"],
     },
-    sitemap: "https://shajalal-portfolio.vercel.app/sitemap.xml",
-    host: "https://shajalal-portfolio.vercel.app",
+    sitemap: "https://shajalal.vercel.app/sitemap.xml",
+    host: "https://shajalal.vercel.app",
   };
 }

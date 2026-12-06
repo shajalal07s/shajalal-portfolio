@@ -97,7 +97,7 @@ export default function ContactArea() {
                           ? "@shajalal07s"
                           : social.label === "LinkedIn"
                           ? "Shajalal Mia"
-                          : "shajalal-portfolio.vercel.app"}
+                          : "shajalal.vercel.app"}
                       </span>
                       <i className="ri-arrow-right-up-line"></i>
                     </a>

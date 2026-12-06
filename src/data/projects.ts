@@ -21,7 +21,7 @@ export const projects: Project[] = [
     image: "/assets/images/projects-v2/portfolio.webp",
     imageAlt: "Shajalal Portfolio website preview",
     stack: ["Next.js", "React", "Tailwind CSS"],
-    liveUrl: "https://shajalal-portfolio.vercel.app",
+    liveUrl: "https://shajalal.vercel.app",
   },
   {
     id: 2,

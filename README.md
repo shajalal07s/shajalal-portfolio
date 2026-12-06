@@ -44,7 +44,7 @@ Without `RESEND_API_KEY` and `CONTACT_EMAIL`, the form returns a clear "not conf
 
 ## Deployment
 
-Deploy to Vercel (or any Next.js host) and add the three environment variables above to the project settings. The included `src/app/sitemap.ts` and `src/app/robots.ts` use `https://shajalal-portfolio.vercel.app` as the canonical base URL; update those files if the production domain changes.
+Deploy to Vercel (or any Next.js host) and add the three environment variables above to the project settings. The included `src/app/sitemap.ts` and `src/app/robots.ts` use `https://shajalal.vercel.app` as the canonical base URL; update those files if the production domain changes.
 
 ## Scripts
 

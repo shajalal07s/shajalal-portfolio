@@ -6,7 +6,7 @@ export const profile = {
   tagline:
     "Building modern digital experiences by combining practical development skills, creative problem-solving and artificial intelligence.",
   availability: "Available for freelance & full-time opportunities",
-  portfolio: "https://shajalal-portfolio.vercel.app",
+  portfolio: "https://shajalal.vercel.app",
   github: "https://github.com/shajalal07s",
   linkedin: "https://www.linkedin.com/in/shajalal-mia-bb0592417/",
 };
